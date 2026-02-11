@@ -10,6 +10,7 @@ def load_emnist(visualize=False, num_samples=10):
     """
     print("Starting EMNIST data loading...")
 
+
     transform = transforms.Compose([
         transforms.ToTensor(),
         transforms.Lambda(lambda x: torch.rot90(x, -1, [1, 2])),
